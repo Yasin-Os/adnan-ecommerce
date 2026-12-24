@@ -94,7 +94,7 @@ export const HERO_SLIDES = [
     secondaryLabel: 'ফ্যাশন কালেকশন',
     secondaryTo: '/shop?category=fashion',
     image:
-      'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=1400&q=80',
     bgTone: '#5C2C0C',
   },
 ];
@@ -130,7 +130,7 @@ export const INITIAL_ORDERS = [
         price: 680,
         quantity: 2,
         image:
-          'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80',
+          'https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=600&q=80',
       },
     ],
     subtotal: 4810,

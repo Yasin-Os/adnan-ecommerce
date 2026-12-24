@@ -39,12 +39,12 @@ const EMPTY_FORM = {
 };
 
 const ORDER_STATUS_OPTIONS = [
-  { value: 'pending', label: 'অর্ডার গৃহীত (Pending)' },
-  { value: 'confirmed', label: 'নিশ্চিতকৃত (Confirmed)' },
-  { value: 'processing', label: 'প্যাকিং চলছে (Processing)' },
-  { value: 'shipped', label: 'ডেলিভারির পথে (Shipped)' },
-  { value: 'delivered', label: 'ডেলিভারি সম্পন্ন (Delivered)' },
-  { value: 'cancelled', label: 'বাতিলকৃত (Cancelled)' },
+  { value: 'pending', shortLabel: 'পেন্ডিং', label: 'অর্ডার গৃহীত (Pending)' },
+  { value: 'confirmed', shortLabel: 'নিশ্চিতকৃত', label: 'নিশ্চিতকৃত (Confirmed)' },
+  { value: 'processing', shortLabel: 'প্যাকিং চলছে', label: 'প্যাকিং চলছে (Processing)' },
+  { value: 'shipped', shortLabel: 'ডেলিভারির পথে', label: 'ডেলিভারির পথে (Shipped)' },
+  { value: 'delivered', shortLabel: 'ডেলিভারি সম্পন্ন', label: 'ডেলিভারি সম্পন্ন (Delivered)' },
+  { value: 'cancelled', shortLabel: 'বাতিলকৃত', label: 'বাতিলকৃত (Cancelled)' },
 ];
 
 export default function AdminPage() {
@@ -608,7 +608,7 @@ export default function AdminPage() {
                 className={`chip-btn ${orderStatusFilter === opt.value ? 'active' : ''}`}
                 onClick={() => setOrderStatusFilter(opt.value)}
               >
-                {opt.label.split(' ')[0]}
+                {opt.shortLabel}
               </button>
             ))}
           </div>

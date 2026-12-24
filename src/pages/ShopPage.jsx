@@ -126,8 +126,7 @@ export default function ShopPage() {
           </div>
           <button
             type="button"
-            className="btn btn-outline btn-sm"
-            style={{ display: 'inline-flex' }}
+            className="btn btn-outline btn-sm mobile-filter-toggle"
             onClick={() => setMobileFilterOpen((o) => !o)}
           >
             <SlidersHorizontal size={15} />
@@ -139,10 +138,7 @@ export default function ShopPage() {
       <div className="shop-layout">
         {/* Sidebar Filters */}
         <aside
-          className="filter-sidebar"
-          style={{
-            display: mobileFilterOpen ? 'flex' : undefined,
-          }}
+          className={`filter-sidebar ${mobileFilterOpen ? 'is-open' : ''}`}
         >
           {/* Search */}
           <div>

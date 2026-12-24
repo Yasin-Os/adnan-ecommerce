@@ -191,7 +191,7 @@ export default function HomePage() {
 
             <div className="promo-banner" style={{ background: '#5C2C0C' }}>
               <img
-                src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=80"
+                src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=900&q=80"
                 alt="খাঁটি দেশীয় গ্রোসারি"
               />
               <div className="promo-banner-content">

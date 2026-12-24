@@ -224,9 +224,9 @@ export const INITIAL_PRODUCTS = [
     isBestSeller: false,
     isFlashSale: false,
     images: [
-      'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80',
     ],
     shortDesc:
       '৩৬০-ডিগ্রি সারাউন্ড সাউন্ড, IPX7 ওয়াটারপ্রুফ বডি, ১৮ ঘণ্টা ব্যাটারি ও টিডব্লিউএস পেয়ারিং।',
@@ -797,9 +797,9 @@ export const INITIAL_PRODUCTS = [
     isFlashSale: true,
     flashSoldPercent: 88,
     images: [
-      'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80',
       'https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80',
     ],
     shortDesc:
       'সরাসরি সুন্দরবনের মৌয়ালদের কাছ থেকে সংগৃহীত ১০০% ভেজালমুক্ত খলিশা ও গরান ফুলের কাঁচা মধু।',
