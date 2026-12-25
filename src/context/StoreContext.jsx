@@ -346,6 +346,13 @@ export function StoreProvider({ children }) {
       );
 
       setOrders((prev) => [newOrder, ...prev]);
+
+      // Send order to server (Telegram notify + Google Sheet log)
+      fetch('https://adnan-orders.hmmd72738.workers.dev/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(newOrder),
+      }).catch(() => {});
       clearCart();
       showToast(`অর্ডার সফলভাবে সম্পন্ন হয়েছে! অর্ডার আইডি: ${orderId}`, 'success');
       return newOrder;
